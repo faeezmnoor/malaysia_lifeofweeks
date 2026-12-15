@@ -1,13 +1,13 @@
 # STATE — malaysia_lifeofweeks
 <!-- layer: state · status: living · budget: 80 lines -->
-verified: 2026-12-15 at 68178997c by npm run build exit 0 and the Mandate 0.2.0 lint at 0 FAIL, on the pull request that moved this repository to Mandate 0.2.0
+verified: 2026-12-15 at 01a6cd007 by npm run build exit 0 and the Mandate 0.2.0 lint at 0 FAIL, after the move to Mandate 0.2.0 merged
 
 ## Now
 - A browser-only React + Vite life-in-weeks app; deployment is not recorded in the repo.
 - Adopted the house standard at Minimal tier (PR #1, merged 2026-10-06): AGENTS.md, CLAUDE.md, STATE.md, CI with build and standard-check required on main.
-- Standard 1.7.0 re-applied 2026-11-20 (pull request 4, e919f1c): lint bundle and declared version; no line-length or chain-length rows, so nothing changes on 2026-12-14. The 1.6.0 re-apply and its local audit (docs/records/audit-2026-11.md) merged 2026-11-11.
+- Mandate 0.2.0 adopted 2026-12-15 (pull request 6, 01a6cd0): `.mandate/` in place of `.standard/`
 ## Next
-- Nothing planned; the project is complete. Future work opens a slice under docs/slices/.
+- Nothing planned; the project is complete. Future work opens a branch and a pull request whose description carries the plan.
 ## Blocked
 - reported defect: `npm run lint` fails with 13 react-hooks errors in src/App.jsx; out of scope for the documentation migration; the owner decides whether to fix
 
@@ -16,6 +16,7 @@ verified: 2026-12-15 at 68178997c by npm run build exit 0 and the Mandate 0.2.0 
 
 ## Owner items
 - Decide whether to fix the 13 react-hooks lint errors in src/App.jsx (`npm run lint`); a code change, not part of a documentation pass.
+- Add Mandate's permission rules to .claude/settings.json (Mandate's docs/permissions.md lists them)
 
 ## Measurements
 | Slice | Builder tokens | Reviewer tokens | Fix rounds |
