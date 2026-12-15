@@ -22,9 +22,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0  # the lint reads the verified commit (T2)
+          fetch-depth: 0  # the lint reads the verified commit (rule ST2)
       - uses: oven-sh/setup-bun@v2
-      - run: bun .standard/standard-check.mjs .
+      - run: bun .mandate/mandate-check.mjs .
 
   eslint:
     runs-on: ubuntu-latest

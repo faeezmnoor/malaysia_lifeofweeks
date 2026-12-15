@@ -1,6 +1,6 @@
 # STATE — malaysia_lifeofweeks
 <!-- layer: state · status: living · budget: 80 lines -->
-verified: 2026-11-20 at e919f1c by npm run build exit 0 and the 1.7.0 lint at 0 FAIL, 0 WARN; CI checks on pull request 4 read (build, eslint, standard-check pass); PR list read (none open)
+verified: 2026-12-15 at 68178997c by npm run build exit 0 and the Mandate 0.2.0 lint at 0 FAIL, on the pull request that moved this repository to Mandate 0.2.0
 
 ## Now
 - A browser-only React + Vite life-in-weeks app; deployment is not recorded in the repo.
